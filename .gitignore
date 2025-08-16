@@ -1,0 +1,21 @@
+cat > .gitignore << EOF
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Database data
+db_data/
+
+# Docker
+.docker/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+EOF
